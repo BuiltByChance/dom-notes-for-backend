@@ -1,0 +1,45 @@
+:root { color-scheme: light; font-family: Inter, "Microsoft YaHei", system-ui, sans-serif; color: #242b29; background: #fafaf6; }
+body { margin: 0; }
+.mast { background: #173d35; color: #fbfff9; }
+.bar, .layout { max-width: 70rem; margin: auto; padding: 0 1.5rem; }
+.bar { min-height: 4rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.bar strong { font-size: 1.12rem; }
+.bar a { color: inherit; }
+a { color: #16604b; text-underline-offset: .22em; }
+.layout { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); }
+aside, main { padding: 2.5rem 0; min-width: 0; }
+aside h2 { font-size: 1rem; margin: .4rem 0 1rem; }
+#chapters { display: grid; gap: .18rem; }
+#chapters a { display: block; border-radius: .35rem; padding: .5rem .75rem; text-decoration: none; color: #354943; }
+#chapters a[aria-current] { background: #daeadf; color: #103e2e; font-weight: 700; }
+#chapters a:hover { text-decoration: underline; }
+button.action, .case button { border: 1px solid #35705d; border-radius: .4rem; font: inherit; font-weight: 600; padding: .42rem .85rem; color: #154a37; background: white; cursor: pointer; }
+button.action { margin-top: 1.5rem; background: #215742; color: white; }
+button:disabled { opacity: .65; cursor: wait; }
+button:not(:disabled):hover { filter: brightness(.94); }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #b97625; outline-offset: 2px; }
+#summary, #preview > p { font-size: .9rem; line-height: 1.6; color: #44594f; }
+h1 { font-family: "Source Han Serif SC", "Noto Serif CJK SC", SimSun, Georgia, serif; font-size: clamp(1.8rem, 4vw, 2.65rem); margin: 0 0 .6rem; line-height: 1.3; }
+#prompt { line-height: 1.75; margin: .3rem 0 1rem; }
+.references { display: flex; gap: 1.2rem; margin-bottom: 2rem; font-size: .92rem; }
+.case { padding: 1rem 0; border-top: 1px solid #cdd8cf; }
+.case-head { display: flex; gap: .9rem; align-items: center; justify-content: space-between; }
+.case h2 { margin: 0; font-size: 1.07rem; }
+.case button { flex: none; }
+.case details { margin-top: .65rem; }
+.case summary { cursor: pointer; font-size: .92rem; color: #245f44; }
+.case .failed { color: #8c2d25; }
+.case dl { border-left: 2px solid #cdd8cf; padding-left: .9rem; }
+.case dt { margin-top: .65rem; }
+.case dd { margin: .22rem 0; overflow-wrap: anywhere; font: .88rem/1.55 "IBM Plex Mono", Consolas, monospace; color: #364e40; white-space: pre-wrap; }
+#preview { margin: 1.4rem 0; }
+#preview h2 { font-size: 1.1rem; }
+#stage { border: 1px dashed #90a99a; padding: 1rem; overflow: auto; background: white; }
+@media (max-width: 720px) {
+  .layout { display: block; }
+  aside { padding: 1rem 0 .6rem; border-bottom: 1px solid #cdd8cf; }
+  #chapters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #chapters a { padding: .35rem; }
+  main { padding: 1.5rem 0; }
+  button.action { margin-top: .85rem; }
+}
